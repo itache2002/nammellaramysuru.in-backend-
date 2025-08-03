@@ -1,0 +1,47 @@
+    1.FOR POSTING AN EVENT=>
+{
+    "event_name": "Mysuru Dasara Procession",
+    "event_date": "2025-10-03",
+    "event_time": "14:00:00",
+    "cost": "Free to watch",
+    "event_image": "http://example.com/dasara.png",
+    "location": "Mysore Palace",
+    "contact": {
+        "email": "tourism@mysuru.gov.in",
+        "phone": "123-456-7890"
+    },
+    "priority": true
+}
+
+2. users register
+{
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "password": "securepassword123",
+    "phone": "9876543210",
+    "interest": ["music", "tech", "food"],
+    "image": "https://example.com/priya.jpg"
+}
+
+3. for updating the event table
+
+{
+    "event_name": "Pro Skating Board Competition",
+    "event_date": "2025-10-09T00:00:00.000Z",
+    "event_time": "14:00:00",
+    "cost": "200rs/-",
+    "event_image": "/images/event-1754207342242.jpg",
+    "location": "Mysore ground",
+    "contact": {
+        "email": "tourism@mysuru.hell.in",
+        "phone": "123-456-7840"
+    },
+    "active": true,
+    "priority": true,
+    "tags": [
+        "skating",
+        "sports",
+        "outdoor",
+        "competition"
+    ]
+}
